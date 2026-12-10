@@ -25,7 +25,7 @@ Aplicação web desenvolvida em **Laravel 13** para gerenciamento de agendamento
 ## 🛠️ Tecnologias Utilizadas
 
 - **Back-end:** PHP 8.5, Laravel 13
-- **Banco de Dados:** SQLite
+- **Banco de Dados:** MySQL
 - **Front-end:** Blade Templates, Tailwind CSS, Google Fonts (*Cormorant Garamond* e *Plus Jakarta Sans*)
 - **Bibliotecas:** `barryvdh/laravel-dompdf` (geração de PDF)
 
